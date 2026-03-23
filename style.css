@@ -1,0 +1,36 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-container{
+    background-color: crimson;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+input{
+    padding: 5px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+
+.btn{
+    background-color: rgb(221, 151, 151);
+    border: none;
+    outline: none;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    }
+
+   ul{
+    list-style: none;
+    color: rgb(43, 110, 43);
+    font-weight: bold;
+    font-size: 18px;
+   } 
